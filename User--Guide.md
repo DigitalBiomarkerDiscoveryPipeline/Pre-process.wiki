@@ -1,4 +1,4 @@
-## # USER GUIDE for Pre-processing module
+## USER GUIDE for Pre-processing module
 All you need to do is, clone the github repository and get the code on your personal computer.
 
 $ git clone https://github.com/DigitalBiomarkerDiscoveryPipeline/Pre-process.git
